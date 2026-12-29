@@ -1,3 +1,5 @@
+**한국어** | [English](README.en.md)
+
 # 히트 마스크 HDA — Hit Up · Hit Radial
 
 ## 개요
